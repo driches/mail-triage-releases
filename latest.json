@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "url": "https://github.com/driches/mail-triage-releases/releases/download/v1.4.1/Mail-Triage-1.4.1.zip",
-  "sha256": "be8997af1da20608464006ab3a370c35363d6abccc52e94579523b0422f76ea0",
-  "dmg": "https://github.com/driches/mail-triage-releases/releases/download/v1.4.1/Mail-Triage-1.4.1.dmg",
-  "notes": "Uses much less of your Claude plan: each check now sorts only new emails, and sorting uses Sonnet by default. You can also add your own Anthropic key in Settings. When you press Not right, the panel now stays open so you can save what Mail Triage learned."
+  "version": "1.5.0",
+  "url": "https://github.com/driches/mail-triage-releases/releases/download/v1.5.0/Mail-Triage-1.5.0.zip",
+  "sha256": "d3842ab0635ee147f061411cd6701cf9041766a00f60ac93216392577f2791fc",
+  "dmg": "https://github.com/driches/mail-triage-releases/releases/download/v1.5.0/Mail-Triage-1.5.0.dmg",
+  "notes": "Mail Triage now keeps a list of the emails that need you, grouped by when they're due, until you tick them off, and the digest email shows the same list. You can change an email's date, drag it to another day, and tick Important or Urgent; anything left waiting for a few days moves up so you notice it. If someone else is dealing with an email, press Hand off: it waits on the Handed off tab and comes back after a few days so you can check on them. Nothing is sent or forwarded. Finished emails go to Done, where Put back returns them. Insights now shows how you're keeping up, with numbers and charts. The first check after this update sorts all your recent mail again, so it may take a little longer."
 }
